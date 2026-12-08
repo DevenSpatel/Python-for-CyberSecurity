@@ -13,10 +13,13 @@ finally:
     s.close()'''
 
 
-s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+#Second program, retrived local socket address aswell as endpoint address
+'''s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 s.connect(('google.com', 80))
 
 print("Local Address: ", s.getsockname())
 print("Remote Address: ", s.getpeername())
 
-s.close()
+s.close()'''
+
+
